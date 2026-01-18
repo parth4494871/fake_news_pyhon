@@ -1,0 +1,5 @@
+{
+  "name": "TruthScan - AI Fake News Detector",
+  "description": "A sophisticated AI-powered application that detects real and fake news headlines or articles using advanced text classification logic, mimicking a high-end Streamlit interface.",
+  "requestFramePermissions": []
+}
