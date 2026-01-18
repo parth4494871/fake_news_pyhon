@@ -8,9 +8,12 @@ export enum NewsStatus {
 }
 
 export interface AnalysisResult {
+  id: string;
+  text: string;
   status: NewsStatus;
   confidence: number;
   explanation: string;
+  timestamp: number;
 }
 
 export interface GeminiResponse {
